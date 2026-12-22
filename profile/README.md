@@ -33,7 +33,7 @@
 | [`virtio_net`](https://github.com/kstar-labs/virtio_net) | 独立 legacy virtio-net 驱动包，通过 `kd_netdev` 发布网络设备 |
 | [`virtio_blk`](https://github.com/kstar-labs/virtio_blk) | 独立 legacy virtio-blk 驱动包，通过 `kd_blkdev` 发布块设备 |
 | [`kpm`](https://github.com/kstar-labs/kpm) | k* 的工作区、包管理器和轻量构建驱动：多版本 registry、版本选择、manifest、lockfile、sync、build graph 和 QEMU run |
-| [`mykernel`](https://github.com/kstar-labs/mykernel) | x86_64 / AArch64 参考内核：4 CPU、用户态、BusyBox shell、`/mnt` ext4、lwIP 网络和 virtio 驱动包；`linux-abi-kproc` 分支接入 `kproc` |
+| [`mykernel`](https://github.com/kstar-labs/mykernel) | x86_64 / AArch64 参考内核：4 CPU、用户态、BusyBox shell、`/mnt` ext4、lwIP 网络和 virtio 驱动包；默认 `main` 分支可直接构建和运行 |
 
 ## 架构关系
 
